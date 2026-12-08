@@ -1,0 +1,23 @@
+# Compiled Java classes
+bin/
+out/
+target/
+*.class
+
+# Local database credentials (keep db.properties.example tracked)
+db.properties
+
+# JAR files (except if user chooses to keep local libs)
+# Uncomment the next line if you don't want to commit downloaded connector JARs
+# lib/*.jar
+
+# IDE / OS files
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+Thumbs.db
+.DS_Store
+
